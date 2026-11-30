@@ -45,22 +45,7 @@
       border-left: 5px solid #5a7a5a;
       width: calc(100% - 40px);
     }
-    .intro h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.25rem;
-      margin-bottom: 8px;
-    }
-    .intro p { font-size: 0.95rem; color: #444; line-height: 1.6; margin-bottom: 12px; }
-    .legend { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
-    .legend li { font-size: 0.9rem; color: #555; line-height: 1.5; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
-    .picks-label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #999; margin-bottom: 8px; }
-    .picks { display: flex; flex-wrap: wrap; gap: 8px; }
-    .pick {
-      font-family: inherit; font-size: 0.88rem; font-weight: 500; cursor: pointer;
-      background: #f4f7f0; color: #3d5a3d; border: 1px solid #dfe8d6;
-      border-radius: 20px; padding: 8px 14px;
-    }
-    .pick:hover { background: #e9f0e1; }
+    .intro p { font-size: 0.95rem; color: #444; line-height: 1.6; }
 
     /* Filters */
     .filters {
@@ -350,19 +335,7 @@
 </header>
 
 <section class="intro">
-  <h2>New here? Start here.</h2>
   <p>Everything below is a small app I built for friends and family. Tap any tile for screenshots and what it does, or open it straight away.</p>
-  <ul class="legend">
-    <li><span class="badge badge-open">Open</span> Ready to use now &#8212; most just need a quick sign-up.</li>
-    <li><span class="badge badge-request">By request</span><span class="badge badge-invite">By invitation</span><span class="badge badge-private">Private</span> Email me and I'll get you set up.</li>
-  </ul>
-  <div class="picks-label">Not sure where to begin?</div>
-  <div class="picks">
-    <button class="pick" type="button" onclick="openApp('nightly-bites')">I cook &#8594; Nightly Bites</button>
-    <button class="pick" type="button" onclick="openApp('gulliver-travels')">Trip coming up &#8594; Gulliver Travels</button>
-    <button class="pick" type="button" onclick="openApp('use-or-lose')">Full freezer &#8594; Use or Lose</button>
-    <button class="pick" type="button" onclick="openApp('cover-up')">Just for fun &#8594; Cover Up</button>
-  </div>
 </section>
 
 <nav class="filters" aria-label="Filter apps">
