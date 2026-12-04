@@ -145,6 +145,7 @@
     .card-nightly   { --accent: #c06b3a; }
     .card-useorlose { --accent: #3a7ca5; }
     .card-point     { --accent: #2a3a6a; }
+    .card-stock     { --accent: #2f7d5b; }
     .card-cena      { --accent: #a0522d; }
     .card-trip      { --accent: #2a6a8a; }
     .card-wine      { --accent: #7a2a4a; }
@@ -764,6 +765,42 @@
 <li><span class="step-num">4</span><span>Your transactions will start syncing automatically. Explore your spending breakdown, set up your cards, and check which benefits you still have available.</span></li>
 <li><span class="step-num">5</span><span>Add Point-Taken to your home screen — tap Share then "Add to Home Screen" on iPhone, or the menu on Android — for quick access anytime you want to check your spending.</span></li>
 </ol>
+        </div>
+      </div>
+    </template>
+    </article>
+    <article class="tile card-stock" id="app-stock-it-to-me" data-cat="money" data-status="open" data-slug="stock-it-to-me">
+      <div class="tile-top"><span class="tile-icon" aria-hidden="true">📈</span><span class="badge badge-open">Open</span></div>
+      <h3 class="tile-title">Stock It to Me</h3>
+      <p class="tile-sub">Watch your US stocks with live prices, charts and news</p>
+      <div class="tile-actions"><a href="https://stock-watcher-drab.vercel.app" target="_blank" rel="noopener" class="btn-open">Open app &#8599;</a><button class="btn-details" type="button" onclick="openApp('stock-it-to-me')">Details &#8250;</button></div>
+      <template id="tpl-stock-it-to-me">
+      <div class="modal-card card-stock">
+        <div class="modal-head">
+          <div class="card-tag">📈 Money</div>
+          <h3 class="modal-title">Stock It to Me <span class="badge badge-open">Open</span></h3>
+          <div class="modal-sub">Watch your US stocks with live prices, charts and news</div>
+          <p class="modal-desc">Paste or upload a list of US stock tickers and see their prices, with a chart, 52-week range and recent news for each one. Add your share counts to see how your holdings are doing and how they're split up.</p>
+          <div class="modal-actions"><a href="https://stock-watcher-drab.vercel.app" target="_blank" rel="noopener" class="btn-open">Open app &#8599;</a></div>
+        </div>
+        <div class="modal-body">
+          <div class="features-label">What it does</div>
+          <ul class="features-list">
+            <li>Paste tickers or upload a spreadsheet (.xlsx, .csv or .txt) and your list is ready</li>
+            <li>Prices that update through the day, with pre-market and after-hours prices when the market is closed</li>
+            <li>Tap any stock for its price history chart, 52-week high and low, and recent news</li>
+            <li>Sort A&#8211;Z or by biggest movers, with the Dow and Nasdaq shown alongside</li>
+            <li>Holdings tab: add shares and cost (or paste a brokerage statement) to see your gains</li>
+            <li>Allocation tab shows how your portfolio splits across your stocks</li>
+            <li>No sign-in &#8212; your list is saved in your own browser</li>
+          </ul>
+          <div class="steps-label">How to get started</div>
+          <ol class="steps-list">
+            <li><span class="step-num">1</span><span>Go to <a href="https://stock-watcher-drab.vercel.app" target="_blank">stock-watcher-drab.vercel.app</a>. There's nothing to sign up for.</span></li>
+            <li><span class="step-num">2</span><span>Paste your tickers or upload a spreadsheet of them.</span></li>
+            <li><span class="step-num">3</span><span>Tap a stock for its chart and news, or open the Holdings tab and add your share counts.</span></li>
+            <li><span class="step-num">4</span><span>Add it to your home screen from your browser's menu so it opens like an app.</span></li>
+          </ol>
         </div>
       </div>
     </template>
