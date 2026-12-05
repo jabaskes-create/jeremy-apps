@@ -2,7 +2,7 @@
   "name": "Jeremy's Apps",
   "short_name": "Jeremy's Apps",
   "start_url": "/",
-  "display": "browser",
+  "display": "standalone",
   "background_color": "#f7f5f0",
   "theme_color": "#f7f5f0",
   "icons": [
@@ -15,6 +15,13 @@
       "src": "/icon-512.png",
       "sizes": "512x512",
       "type": "image/png"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
-  ]
+  ],
+  "id": "/"
 }
