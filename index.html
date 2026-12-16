@@ -252,6 +252,12 @@
       dialog { width: 96vw; max-height: 92vh; }
     }
 
+    .suite { background: white; border-radius: 16px; box-shadow: 0 2px 12px rgba(0,0,0,0.07); border-left: 5px solid #c06b3a; padding: 20px 22px; margin-bottom: 18px; line-height: 1.55; }
+    .suite h3 { font-family: 'Playfair Display', serif; font-size: 1.35rem; margin-bottom: 4px; }
+    .suite p { color: #555; font-size: 0.95rem; }
+    .suite ul { list-style: none; display: grid; gap: 12px; margin: 14px 0; font-size: 0.95rem; }
+    .suite button { font: inherit; font-weight: 600; color: #1a1a1a; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+
     /* Carousel */
     .carousel {
       position: relative;
@@ -352,6 +358,16 @@
 
   <section class="group" data-cat="food">
     <h2 class="group-title">Food &amp; wine</h2>
+    <div class="suite">
+      <h3>Plan it. Cook it. Log it.</h3>
+      <p>Three apps that work on their own, and better together.</p>
+      <ul>
+        <li>🍽️ <button type="button" onclick="openApp('nightly-bites')">Nightly Bites</button> <em>plans it.</em> Pick something from the cookbook and send what you need to the shopping list.</li>
+        <li>🧊 <button type="button" onclick="openApp('use-or-lose')">Use or Lose</button> <em>stocks it.</em> Tap Cook this on a recipe to check it against your freezers and pantry. It shares a login and shopping list with Nightly Bites.</li>
+        <li>⚖️ <button type="button" onclick="openApp('weight-weight')">Weight! Weight!</button> <em>logs it.</em> Pull that recipe from the cookbook, say how much you ate and get your calories. Connect the two and your dinner shows up in your Nightly Bites journal too.</li>
+      </ul>
+      <p><em>Start with whichever one solves your problem and add the others later.</em></p>
+    </div>
     <div class="grid">
     <article class="tile card-nightly" id="app-nightly-bites" data-cat="food" data-status="open" data-slug="nightly-bites">
       <div class="tile-top"><span class="tile-icon" aria-hidden="true">🍽️</span><span class="badge badge-open">Open</span></div>
