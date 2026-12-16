@@ -147,6 +147,7 @@
 
     .card-gulliver  { --accent: #4a7c6f; }
     .card-nightly   { --accent: #c06b3a; }
+    .card-weight    { --accent: #2f9e6e; }
     .card-useorlose { --accent: #3a7ca5; }
     .card-point     { --accent: #2a3a6a; }
     .card-stock     { --accent: #2f7d5b; }
@@ -383,6 +384,42 @@
 <li><span class="step-num">3</span><span>Browse the Community Cookbook to see what others in the group have been cooking and saving.</span></li>
 <li><span class="step-num">4</span><span>Try the recipe saver — paste any recipe URL and it'll be cleaned up and added to your recipe box instantly.</span></li>
 <li><span class="step-num">5</span><span>Add Nightly Bites to your home screen — tap Share then "Add to Home Screen" on iPhone, or the menu on Android. It opens full-screen with no browser in the way.</span></li>
+</ol>
+        </div>
+      </div>
+    </template>
+    </article>
+    <article class="tile card-weight" id="app-weight-weight" data-cat="food" data-status="open" data-slug="weight-weight">
+      <div class="tile-top"><span class="tile-icon" aria-hidden="true">⚖️</span><span class="badge badge-open">Open</span></div>
+      <h3 class="tile-title">Weight! Weight!</h3>
+      <p class="tile-sub">Say what you ate and it does the counting</p>
+      <div class="tile-actions"><a href="https://weight-weight.vercel.app" target="_blank" rel="noopener" class="btn-open">Open app &#8599;</a><button class="btn-details" type="button" onclick="openApp('weight-weight')">Details &#8250;</button></div>
+      <template id="tpl-weight-weight">
+      <div class="modal-card card-weight">
+        <div class="modal-head">
+          <div class="card-tag">⚖️ Food &amp; wine</div>
+          <h3 class="modal-title">Weight! Weight! <span class="badge badge-open">Open</span></h3>
+          <div class="modal-sub">Say what you ate and it does the counting</div>
+          <p class="modal-desc">A diet tracker that keeps logging simple. Describe a meal in your own words and it estimates the calories and macros, then shows where you stand against your own goals for the day, the week and the month.</p>
+          <div class="modal-actions"><a href="https://weight-weight.vercel.app" target="_blank" rel="noopener" class="btn-open">Open app &#8599;</a></div>
+        </div>
+        <div class="modal-body">
+          <div class="carousel" id="carousel-weight"><div class="carousel-track"><div class="carousel-slide"><img alt="Weight! Weight!: Today at a glance" decoding="async" height="866" loading="lazy" src="images/weight-1.jpg" width="400"/><div class="carousel-caption">Today at a glance</div></div><div class="carousel-slide"><img alt="Weight! Weight!: Logging breakfast" decoding="async" height="866" loading="lazy" src="images/weight-2.jpg" width="400"/><div class="carousel-caption">Logging breakfast</div></div><div class="carousel-slide"><img alt="Weight! Weight!: The day&#39;s meals" decoding="async" height="866" loading="lazy" src="images/weight-3.jpg" width="400"/><div class="carousel-caption">The day&#39;s meals</div></div><div class="carousel-slide"><img alt="Weight! Weight!: Your week" decoding="async" height="866" loading="lazy" src="images/weight-4.jpg" width="400"/><div class="carousel-caption">Your week</div></div><div class="carousel-slide"><img alt="Weight! Weight!: Coach" decoding="async" height="866" loading="lazy" src="images/weight-5.jpg" width="400"/><div class="carousel-caption">Coach</div></div></div><button class="carousel-btn carousel-prev" onclick="carouselMove('carousel-weight',-1)">‹</button><button class="carousel-btn carousel-next" onclick="carouselMove('carousel-weight',1)">›</button><div class="carousel-dots" id="dots-carousel-weight"><span class="carousel-dot active" onclick="carouselGoto('carousel-weight',0)"></span><span class="carousel-dot" onclick="carouselGoto('carousel-weight',1)"></span><span class="carousel-dot" onclick="carouselGoto('carousel-weight',2)"></span><span class="carousel-dot" onclick="carouselGoto('carousel-weight',3)"></span><span class="carousel-dot" onclick="carouselGoto('carousel-weight',4)"></span></div></div>
+<div class="features-label">What it does</div>
+<ul class="features-list">
+<li>Describe what you ate and get calories, protein, fat and carbs, all editable</li>
+<li>Dashboard for calories, protein, fiber, sodium, steps and your weight goal</li>
+<li>Quick add for the things you eat or drink all the time</li>
+<li>Week and month charts against your own calorie goal</li>
+<li>The Coach suggests how to finish the day; the Cop weighs in before you eat something</li>
+<li>Links to your Nightly Bites cookbook, and lets you share a meal with someone else's log</li>
+</ul>
+<div class="steps-label">How to get started</div>
+<ol class="steps-list">
+<li><span class="step-num">1</span><span>Go to <a href="https://weight-weight.vercel.app" target="_blank">weight-weight.vercel.app</a> and create an account with your email and a password.</span></li>
+<li><span class="step-num">2</span><span>Open settings and set your calorie and nutrition goals.</span></li>
+<li><span class="step-num">3</span><span>Tap Log, describe your first meal, check the numbers and save.</span></li>
+<li><span class="step-num">4</span><span>Add it to your home screen — tap Share then "Add to Home Screen" on iPhone, or the menu on Android.</span></li>
 </ol>
         </div>
       </div>
